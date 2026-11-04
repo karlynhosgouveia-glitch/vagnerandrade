@@ -119,11 +119,11 @@ body {
     margin-bottom: 10px;
     color: #d1d5db;
     text-align: center;
-    filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.65));
 }
 
 .btn {
-    display: inline-block;
+    display: block;
+    margin: 0 auto;
     width: 220px;
     height: 80px;
     background: url('img/prancha.png') no-repeat center center;
